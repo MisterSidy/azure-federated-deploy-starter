@@ -13,7 +13,11 @@ on:
     branches:
       - main
   workflow_dispatch:
-
+  
+permissions: 
+  id-token: write
+  contents: read
+  
 env:
   AZURE_WEBAPP_NAME: "app-fedid-t2vmf6lroox36"
 
